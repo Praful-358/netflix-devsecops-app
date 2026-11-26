@@ -6,7 +6,7 @@ pipeline {
     ECR_REPOSITORY = 'netflix-app'
     IMAGE_TAG = "${BUILD_NUMBER}"
     GITOPS_REPO_SSH = 'git@github.com:YOUR_ORG/netflix-gitops.git'
-    GITOPS_BRANCH = 'main'
+    GITOPS_BRANCH = 'master'
   }
   stages {
     stage('Checkout') { steps { checkout scm } }
